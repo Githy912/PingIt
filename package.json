@@ -1,0 +1,13 @@
+{
+  "name": "pingit",
+  "version": "2.3.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.15.0",
+    "sqlite3": "^5.1.7"
+  }
+}

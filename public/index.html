@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PingIt - Official Chatting App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="login-container" id="loginDiv">
+  <h2>Welcome to PingIt!</h2>
+  <input type="text" id="username" placeholder="Enter username">
+  <input type="text" id="room" placeholder="Enter room">
+  <button id="joinBtn">Join</button>
+</div>
+
+<div class="sidebar">
+  <h3>Rooms</h3>
+  <ul id="roomsList">
+    <!-- Rooms will be dynamically added here -->
+  </ul>
+  <input type="text" id="newRoom" placeholder="New room name">
+  <button id="addRoomBtn">Add Room</button>
+
+  <h3>Online Users</h3>
+  <ul id="usersList"></ul>
+</div>
+
+
+<div class="chat-app" id="chatDiv" style="display:none;">
+  <div class="sidebar">
+    <h3>Online Users</h3>
+    <ul id="usersList"></ul>
+  </div>
+
+  <div class="chat-container">
+    <div class="chat-header">
+      <h3 id="roomName"></h3>
+    </div>
+    <div id="messages" class="messages"></div>
+    <div class="input-container">
+      <input type="text" id="messageInput" placeholder="Type your message...">
+      <button id="sendBtn">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
